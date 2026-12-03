@@ -206,9 +206,9 @@ git push origin change_point
 12 56 70 
 
 
-git checkout -b change_point-v3
+git checkout -b change_point-v6
 
-git pull origin change_point-v3
+git pull origin change_point-v6
 
 
 git config --global user.email "arche0840@gmail.com"
@@ -222,7 +222,7 @@ git add .
 
 git commit -m "$(date +%Y%m%d_%H%M)"
 
-git push -u origin change_point-v4
+git push -u origin change_point-v6
 
 
 
